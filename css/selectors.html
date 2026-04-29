@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .boxes .box:first-child{
+        background-color: red;
+    }
+    /* .box::first-line{
+        color: gray;
+    } */
+
+    [data-type=hi]{
+        background-color: blueviolet;
+    }
+    
+    .boxes::before{
+        content: "hello there";
+    }
+    
+    ::selection{
+        color: aqua;
+        background-color: black;
+    }
+
+    .box:hover{
+        background: yellowgreen;
+    }
+    
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div class="box">hey im a box</div>
+        <div class="box">hey im a box</div>
+        <div data-type="hi" class="box">hey im a box</div>
+        <div class="box">hey im a box</div>
+        <div class="box">hey im a box</div>
+        
+    </div>
+</body>
+</html>

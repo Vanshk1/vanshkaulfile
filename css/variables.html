@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --color: blue;
+            --seccolor: lightblue;
+        }
+        .nav{
+            background-color: var(--seccolor);
+        }
+
+        .text{
+            background-color: var(--color);
+        }
+        ul{
+           display: flex;
+           
+        }
+
+        ul li:first-child{
+            background-color: pink;
+        }
+
+        ul li{
+            list-style: none;
+            padding: 32px;
+            border: 2px solid var(--color);
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul>
+            <li>home</li>
+            <li>about</li>
+            <li>contact</li>
+        </ul>
+    </div>
+
+    <div class="text">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nisi vel sint ducimus nihil eum, maiores enim aut architecto odio sequi ut ipsam.
+    </div>
+</body>
+</html>

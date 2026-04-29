@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+
+<body>
+    <form action="post">
+        <div>
+            <label for="username">enter your username</label>
+            <input type="text" id="username" name="username" placeholder="enter your username">
+        </div>
+        <input type="radio" name="gender" id="male">
+        <label for="male">male</label>
+
+        <input type="radio" name="gender" id="female">
+        <label for="female">female</label>
+        <div>
+
+            <input type="checkbox" name="subscribe" id="subscribe">
+            <label for="subscribe">have you subscribed</label>
+        </div>
+
+        <div>
+            <label for="comment">enter your comment</label>
+            <br>
+            <textarea name="comment" id="comment" rows="10" cols="50"></textarea>
+        </div>
+
+        <div>
+            <label for="fruits">select desired fruit</label>
+            <br>
+            <select name="fruits" id="fruits">
+                <option value="apple">apple</option>
+                <option value="banana">banana</option>
+                <option value="cherry">cherry</option>
+            </select>
+        </div>
+    </form>
+</body>
+
+</html>
